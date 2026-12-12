@@ -63,6 +63,8 @@ import re
 import sets
 import sys
 
+import utils.transport
+import utils.session
 # We assume that this file is in the scripts/ directory in the Google
 # Test root directory.
 DEFAULT_GTEST_ROOT_DIR = os.path.join(os.path.dirname(__file__), '..')
